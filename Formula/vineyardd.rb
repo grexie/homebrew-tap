@@ -7,24 +7,24 @@ class Vineyardd < Formula
   on_macos do
     on_arm do
       url "https://github.com/grexie/vineyard/releases/download/v#{version}/vineyardd-darwin-arm64.tar.gz"
-      sha256 "3f089dc3955816d9eaecc12aa9a29da06a83106fefcf7085b58bd8f7f97d0d8f"
+      sha256 "c68e77aa6c5331f529af4e72721f5305de553445584ae26d6e3587316bb47a28"
     end
 
     on_intel do
       url "https://github.com/grexie/vineyard/releases/download/v#{version}/vineyardd-darwin-amd64.tar.gz"
-      sha256 "e37c49549dccc68d8b2c713c79a65d39ccf45cd768968c8194e876c6b64a5f54"
+      sha256 "5abee2119b0ba4ab7e8736f0c83f85f23a8005c1a96a91a0a859d6bb81f3e5ce"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/grexie/vineyard/releases/download/v#{version}/vineyardd-linux-arm64.tar.gz"
-      sha256 "bf13725259c22dc9ee029be8dbbcfb39b051477b3ed295c3c657018b2ab4ba5e"
+      sha256 "932db5ba282ad02d5bc60f45bb52852657a556efb9becd40cdb604273abc77b6"
     end
 
     on_intel do
       url "https://github.com/grexie/vineyard/releases/download/v#{version}/vineyardd-linux-amd64.tar.gz"
-      sha256 "7398de7583db002b29452d78f633543ff9f4fcab489405ff0c37e7a2c602d4a4"
+      sha256 "48dca961d4be6c39491f23ae22360380fee524cbbc2a29fb19fdf9e842e0a0dc"
     end
   end
 
